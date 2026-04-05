@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2025-09-01" view-index="0" gantt-divider-location="366" resource-divider-location="300" version="3.3.3316" locale="en_US">
+    <description/>
+    <view zooming-state="default:9" id="gantt-chart">
+        <field id="tpd15" name="Notes" width="20" order="-1"/>
+        <field id="tpd3" name="Name" width="209" order="0"/>
+        <field id="tpd4" name="Begin date" width="78" order="1"/>
+        <field id="tpd5" name="End date" width="78" order="2"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Name" width="210" order="0"/>
+        <field id="1" name="Default role" width="86" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="156750b720464ea9b0c9ca900b8fa99e" name="First team meeting" meeting="false" start="2026-03-02" duration="1" complete="0" expand="true">
+            <depend id="1" type="2" difference="0" hardness="Strong"/>
+            <depend id="3" type="2" difference="0" hardness="Strong"/>
+            <depend id="4" type="2" difference="0" hardness="Strong"/>
+            <depend id="5" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="1" uid="ce117ed39f3b40a5a309ad58bcf9ae7b" name="Hiring Contractors" meeting="false" start="2026-03-03" duration="7" complete="0" expand="true">
+            <depend id="2" type="1" difference="0" hardness="Strong"/>
+            <depend id="9" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="2" uid="165d303134ca47949933a3306531c683" name="Design the network" meeting="false" start="2026-03-03" duration="14" complete="0" expand="true"/>
+        <task id="3" uid="fbb6a6963fa5492098c6d22488efa51a" name="Order ventilation" meeting="false" start="2026-03-03" duration="21" complete="0" expand="true">
+            <depend id="7" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="4" uid="42e079e59d5d49b3a3d91027dc421b1e" name="Order racks" meeting="false" start="2026-03-03" duration="14" complete="0" expand="true">
+            <depend id="6" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="5" uid="d0067c7c1ff44e81a34ded2ebf36d2dd" name="Order power supplies and data cables" meeting="false" start="2026-03-03" duration="7" complete="0" expand="true">
+            <depend id="11" type="2" difference="0" hardness="Strong"/>
+            <depend id="12" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="6" uid="4b039b18924e4e32a7dca9724a7e839d" name="Install Racks" meeting="false" start="2026-03-23" duration="21" complete="0" expand="true">
+            <depend id="10" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="7" uid="15b080f8c3a846d3953e47fc78a0325e" name="Install Ventilation System" meeting="false" start="2026-04-01" duration="7" complete="0" expand="true">
+            <depend id="10" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="9" uid="7e47b462419946ef8083fe3365146da9" name="DC Renovation" meeting="false" start="2026-03-12" duration="20" complete="0" expand="true">
+            <depend id="11" type="2" difference="0" hardness="Strong"/>
+            <depend id="12" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="10" uid="a9422a4f0c254f39b9b6ab83d588a316" name="Inspection of Raised Floors" meeting="false" start="2026-04-21" duration="2" complete="0" expand="true">
+            <depend id="13" type="2" difference="0" hardness="Strong"/>
+            <depend id="14" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="11" uid="dcf7c216d2fb4763810b992d3b4d5ce0" name="Install power supply" meeting="false" start="2026-04-09" duration="5" complete="0" expand="true">
+            <depend id="13" type="2" difference="0" hardness="Strong"/>
+            <depend id="14" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="12" uid="9c413179805f4a24aa54accc92c69c8d" name="Run cable" meeting="false" start="2026-04-09" duration="7" complete="0" expand="true">
+            <depend id="15" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="13" uid="92dbfae87f4d49308bf5378db6c12785" name="Switchover meeting with functional units" meeting="false" start="2026-04-23" duration="7" complete="0" expand="true">
+            <depend id="15" type="2" difference="0" hardness="Strong"/>
+            <depend id="16" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="14" uid="0a116a129f974f65aa39e3c52884ce4c" name="Power check to racks" meeting="false" start="2026-04-23" duration="1" complete="0" expand="true">
+            <depend id="16" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="15" uid="54d5cc60506f40e4a38db5d18642065f" name="Install test servers" meeting="false" start="2026-05-04" duration="7" complete="0" expand="true">
+            <depend id="17" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="16" uid="35d010c7e52a4732879ede966367299a" name="Safety check" meeting="false" start="2026-05-04" duration="2" complete="0" expand="true">
+            <depend id="18" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="17" uid="900e1b6f57c34363814562f65acc8683" name="Primary systems check" meeting="false" start="2026-05-13" duration="1" complete="0" expand="true">
+            <depend id="19" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="18" uid="73f760839c0c4863b83fd575dde9f1a6" name="Meeting with management" meeting="false" start="2026-05-06" duration="1" complete="0" expand="true"/>
+        <task id="19" uid="400b157f52fd4426bf7e0adb89afd232" name="Move network to new DC" meeting="false" start="2026-05-14" duration="2" complete="0" expand="true"/>
+    </tasks>
+    <resources/>
+    <allocations/>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+    <roles roleset-name="SoftwareDevelopment"/>
+</project>
